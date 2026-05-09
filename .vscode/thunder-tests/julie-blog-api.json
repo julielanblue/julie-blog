@@ -1,0 +1,110 @@
+{
+  "_id": "julie-blog-collection",
+  "clientName": "Thunder Client",
+  "collectionName": "Julie Blog API",
+  "dateExported": "2026-05-09",
+  "version": "1.2",
+  "folders": [],
+  "requests": [
+    {
+      "_id": "req-get-all-posts",
+      "colId": "julie-blog-collection",
+      "containerId": "",
+      "name": "取得所有文章",
+      "url": "http://localhost:8080/api/posts",
+      "method": "GET",
+      "sortNum": 1,
+      "created": "2026-05-09",
+      "modified": "2026-05-09",
+      "headers": [],
+      "params": [],
+      "body": {
+        "type": "none",
+        "raw": "",
+        "form": []
+      }
+    },
+    {
+      "_id": "req-get-post-by-id",
+      "colId": "julie-blog-collection",
+      "containerId": "",
+      "name": "取得單篇文章",
+      "url": "http://localhost:8080/api/posts/1",
+      "method": "GET",
+      "sortNum": 2,
+      "created": "2026-05-09",
+      "modified": "2026-05-09",
+      "headers": [],
+      "params": [],
+      "body": {
+        "type": "none",
+        "raw": "",
+        "form": []
+      }
+    },
+    {
+      "_id": "req-create-post",
+      "colId": "julie-blog-collection",
+      "containerId": "",
+      "name": "新增文章",
+      "url": "http://localhost:8080/api/posts",
+      "method": "POST",
+      "sortNum": 3,
+      "created": "2026-05-09",
+      "modified": "2026-05-09",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"title\": \"我的新文章\",\n  \"content\": \"這是文章內容...\",\n  \"author\": \"Julie\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "req-update-post",
+      "colId": "julie-blog-collection",
+      "containerId": "",
+      "name": "修改文章",
+      "url": "http://localhost:8080/api/posts/1",
+      "method": "PUT",
+      "sortNum": 4,
+      "created": "2026-05-09",
+      "modified": "2026-05-09",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"title\": \"修改後的標題\",\n  \"content\": \"修改後的內容...\",\n  \"author\": \"Julie\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "req-delete-post",
+      "colId": "julie-blog-collection",
+      "containerId": "",
+      "name": "刪除文章",
+      "url": "http://localhost:8080/api/posts/1",
+      "method": "DELETE",
+      "sortNum": 5,
+      "created": "2026-05-09",
+      "modified": "2026-05-09",
+      "headers": [],
+      "params": [],
+      "body": {
+        "type": "none",
+        "raw": "",
+        "form": []
+      }
+    }
+  ]
+}
